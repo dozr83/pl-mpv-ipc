@@ -1,6 +1,6 @@
 # pl-mpv-ipc
 
-英文版本：[README.md](README.md)
+[English](README.md) | 简体中文
 
 一个通过 JSON IPC 控制 mpv 进程，并提供播放列表打开时所需字幕探测
 能力的小型 Rust crate。

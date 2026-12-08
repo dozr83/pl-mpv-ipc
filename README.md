@@ -1,6 +1,6 @@
 # pl-mpv-ipc
 
-Chinese version: [README.zh-CN.md](README.zh-CN.md)
+English | [简体中文](README.zh-CN.md)
 
 A small Rust crate for controlling an mpv process through JSON IPC and for
 running the subtitle probe used when a playlist opens.
