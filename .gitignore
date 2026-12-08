@@ -1,0 +1,33 @@
+# Editor / IDE
+.idea/
+*.iml
+.vscode/
+
+# Rust build output
+target/
+**/*.rs.bk
+*.pdb
+*.profraw
+*.profdata
+
+# Cargo local config may contain machine-specific paths
+.cargo/
+
+# Build / package output
+dist/
+*.log
+
+# Test and coverage output
+coverage/
+lcov.info
+tarpaulin-report.*
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.swp
+*.swo
+*~
